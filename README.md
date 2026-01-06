@@ -1,2 +1,2 @@
 # git-github
-My initial project
+My initial project has been updated now
